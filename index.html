@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+      <style>
+   .background {
+            background-image: url("background.webp");
+            background-size: cover;
+            background-position: center;
+        }
+        .background-image{
+            background-image: url(masha.jpg);
+            background-position: center;
+            background-size: cover;
+        }
+        .background-image2{
+            background-image: url(image.png);
+            background-position: center;
+            background-size: cover;
+        }
+        </style>
+
+<body class="bg-amber-100 min-h-screen flex items-center justify-center p-4 background">
+    <div class="bg-white/5 backdrop-blur-sm rounded-lg shadow-2xl  max-w-md md:max-w-2xl lg:max-w-3xl w-full overflow-hidden">
+        <!-- Header -->
+        <div class="bg-blue-700 text-white py-6 px-6">
+            <h1 class="text-3xl font-bold text-center">Password Generator</h1>
+        </div>
+        
+        <!-- Content -->
+        <div class="p-6">
+            <!-- Password Display -->
+            <div class="mb-6">
+                <div class="flex items-center gap-2">
+                    <input 
+                        type="text" 
+                        id="password" 
+                        placeholder="Password"
+                        class="flex-1 text-2xl font-semibold text-gray-700 bg-gray-50 px-4 py-3 rounded border-2 border-gray-200 focus:outline-none"
+                    />
+                    <button 
+                        id="copyBtn"
+                        class="bg-blue-700 hover:bg-blue-800 text-gray-900 font-bold px-6 py-3 rounded transition-colors background-image"
+                    >
+                        Copy
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Options -->
+            <div class="space-y-4 mb-6">
+                <!-- Length -->
+                <div class="flex items-center justify-between">
+                    <label class="text-xl font-bold text-white">Length</label>
+                    <input 
+                        type="number" 
+                        id="length" 
+                        value="10" 
+                        min="4" 
+                        max="32"
+                        class="w-20 px-3 py-2 border-2 border-gray-300 rounded text-center font-semibold focus:outline-none focus:border-blue-500 background-image2"
+                    />
+                </div>
+                
+                <!-- Uppercase -->
+                <div class="flex items-center justify-between">
+                    <label class="text-xl font-bold text-white">Uppercase</label>
+                    <input 
+                        type="checkbox" 
+                        id="uppercase" 
+                        checked
+                        class="w-6 h-6 accent-red-600 cursor-pointer"
+                    />
+                </div>
+                
+                <!-- Lowercase -->
+                <div class="flex items-center justify-between">
+                    <label class="text-xl font-bold text-white">Lowercase</label>
+                    <input 
+                        type="checkbox" 
+                        id="lowercase" 
+                        checked
+                        class="w-6 h-6 accent-red-600 cursor-pointer"
+                    />
+                </div>
+                
+                <!-- Numbers -->
+                <div class="flex items-center justify-between">
+                    <label class="text-xl font-bold text-white">Numbers</label>
+                    <input 
+                        type="checkbox" 
+                        id="numbers" 
+                        checked
+                        class="w-6 h-6 accent-red-600 cursor-pointer"
+                    />
+                </div>
+                
+                <!-- Symbols -->
+                <div class="flex items-center justify-between">
+                    <label class="text-xl font-bold text-white">Symbols</label>
+                    <input 
+                        type="checkbox" 
+                        id="symbols" 
+                        checked
+                        class="w-6 h-6 accent-red-600 cursor-pointer"
+                    />
+                </div>
+            </div>
+            
+            <!-- Generate Button -->
+            <button 
+                id="generateBtn"
+                class="w-full bg-blue-700 hover:bg-blue-800 text-white font-bold text-xl py-4 rounded transition-colors"
+            >
+                Generate
+            </button>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
